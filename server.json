@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.plugforms/plugforms-mcp",
+  "title": "PlugForms MCP",
+  "description": "Gives any site a working lead form, instant alerts, a Lead Inbox, and auto /llms.txt + /ai-info.",
+  "version": "0.2.1",
+  "websiteUrl": "https://plugforms.com",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@plugforms/mcp",
+      "version": "0.2.1",
+      "transport": {
+        "type": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "@plugforms/mcp"
+        ]
+      }
+    }
+  ]
+}
