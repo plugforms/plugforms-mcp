@@ -1,9 +1,9 @@
 {
   "name": "@plugforms/mcp",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "PlugForms MCP server — 4 tools that give any site a working lead form, instant alerts, a Lead Inbox, and auto-generated /llms.txt + /ai-info. by AI Business Box.",
   "type": "module",
-  "bin": { "plugforms-mcp": "./index.mjs" },
+  "bin": { "plugforms-mcp": "./index.mjs", "mcp": "./index.mjs" },
   "main": "index.mjs",
   "files": ["index.mjs", "README.md", "LICENSE", "verify.mjs"],
   "engines": { "node": ">=18" },
