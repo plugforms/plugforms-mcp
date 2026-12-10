@@ -1,0 +1,20 @@
+{
+  "name": "@plugforms/mcp",
+  "version": "0.2.0",
+  "description": "PlugForms MCP server — 4 tools that give any site a working lead form, instant alerts, a Lead Inbox, and auto-generated /llms.txt + /ai-info. by AI Business Box.",
+  "type": "module",
+  "bin": { "plugforms-mcp": "./index.mjs" },
+  "main": "index.mjs",
+  "files": ["index.mjs", "README.md", "LICENSE", "verify.mjs"],
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node index.mjs", "verify": "node verify.mjs" },
+  "keywords": ["mcp", "forms", "leads", "llms-txt", "geo", "netlify", "ai-search"],
+  "license": "MIT",
+  "homepage": "https://plugforms.com",
+  "repository": { "type": "git", "url": "git+https://github.com/plugforms/plugforms-mcp.git" },
+  "bugs": { "url": "https://github.com/plugforms/plugforms-mcp/issues" },
+  "author": "AI Business Box <hello@aibusinessbox.net>",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
