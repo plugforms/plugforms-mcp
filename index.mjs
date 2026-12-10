@@ -27,7 +27,7 @@ async function call(path, { method = 'GET', body, key = API_KEY } = {}) {
   return j;
 }
 
-const server = new McpServer({ name: 'plugforms-mcp', version: '0.2.0' });
+const server = new McpServer({ name: 'plugforms-mcp', version: '0.2.1' });
 
 server.tool(
   'create_site',
