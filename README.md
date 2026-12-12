@@ -1,5 +1,7 @@
 # @plugforms/mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-plugforms-plugforms-mcp-690ec4ee/badge.svg)](https://www.tensorblock.co/mcp/servers/github-plugforms-plugforms-mcp-690ec4ee)
+
 Official MCP server for **PlugForms** — by AI Business Box. Gives any AI agent
 (Claude, ChatGPT, Cursor, ...) 4 tools that take a site from "no lead form" to
 "working form + instant alerts + Lead Inbox + AI-search files" in under a minute.
