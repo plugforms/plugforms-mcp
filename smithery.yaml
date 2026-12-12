@@ -1,7 +1,9 @@
+# Smithery registry manifest for @plugforms/mcp (PlugForms, by AI Business Box)
+# Docs: https://smithery.ai/docs - lets Smithery index and launch the server.
 startCommand:
   type: stdio
   configSchema:
     type: object
     properties: {}
-  commandFunction: |-
-    (config) => ({ "command": "npx", "args": ["-y", "@plugforms/mcp"] })
+  command: npx
+  args: ["-y", "@plugforms/mcp"]
